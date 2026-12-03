@@ -1,0 +1,53 @@
+{
+  "slug": "laravel",
+  "repo": "laravel-cloud-laravel",
+  "repo_url": "https://github.com/devethanm/laravel-cloud-laravel",
+  "name": "Laravel",
+  "title": "Laravel on Laravel Cloud",
+  "tagline": "A minimal Laravel 13 app, configured the way you'd run it in production.",
+  "accent": "#F53003",
+  "on_accent": "#0a0a0a",
+  "facts": [
+    {
+      "label": "Start command",
+      "value": "managed by Laravel Cloud (Nginx + PHP-FPM)"
+    },
+    {
+      "label": "Health check",
+      "value": "/up"
+    }
+  ],
+  "prompt": "Deploy my copy of the Laravel starter to Laravel Cloud using the Laravel Cloud MCP.\n\nRepository: <your-github-username>/laravel-cloud-laravel (branch main)\n\n1. List my Laravel Cloud organizations. If there is more than one, ask me which to use.\n2. Create an application named \"laravel-cloud-laravel\" from the repository, in the region closest to me (ask if you are unsure). Keep the build and start commands Laravel Cloud pre-fills.\n3. Ask me whether I also want a database and cache. If I do, create a Serverless Postgres database and a Laravel Valkey cache in the same region, smallest sizes with hibernation on, and attach both to the environment. If I add the database, also turn on the scheduler for the app instance and add one queue worker (`php artisan queue:work`), so the Performance tab can show jobs and scheduled tasks.\n4. Deploy, follow the deployment until it finishes, and give me the URL. If it fails, read the deployment logs and tell me what went wrong.",
+  "docs": [
+    {
+      "label": "Laravel Cloud MCP",
+      "url": "https://laravel.com/cloud/docs/mcp-server",
+      "note": "connect Claude, Cursor or any MCP client"
+    },
+    {
+      "label": "Laravel deploy guide",
+      "url": "https://laravel.com/cloud/docs/deploy-guides/laravel",
+      "note": "how Cloud builds, starts and configures this app"
+    },
+    {
+      "label": "PHP runtime",
+      "url": "https://laravel.com/cloud/docs/runtimes#php",
+      "note": "supported versions and how Cloud detects them"
+    },
+    {
+      "label": "Base image",
+      "url": "https://laravel.com/cloud/docs/base-images#php",
+      "note": "system packages available at build and run time"
+    },
+    {
+      "label": "Build add-ons",
+      "url": "https://laravel.com/cloud/docs/build-add-ons",
+      "note": "extra packages such as ffmpeg or imagemagick"
+    },
+    {
+      "label": "Databases & caches",
+      "url": "https://laravel.com/cloud/docs/resources/databases/postgres",
+      "note": "Serverless Postgres, MySQL and Valkey"
+    }
+  ]
+}
